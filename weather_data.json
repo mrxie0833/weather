@@ -754,5 +754,11 @@
         "temperature": 11.7,
         "windspeed": 8.7,
         "weathercode": 55
+    },
+    {
+        "fetch_time": "2026-12-26 17:53:23",
+        "temperature": 10.4,
+        "windspeed": 8.3,
+        "weathercode": 3
     }
 ]
