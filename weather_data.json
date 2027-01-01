@@ -790,5 +790,11 @@
         "temperature": 13.1,
         "windspeed": 9.1,
         "weathercode": 51
+    },
+    {
+        "fetch_time": "2027-01-01 20:37:41",
+        "temperature": 11.1,
+        "windspeed": 2.1,
+        "weathercode": 51
     }
 ]
